@@ -1,0 +1,38 @@
+﻿@page "{id}"
+@model NguyenThiMyNuRazorPages.Pages.News.DetailsModel
+@{
+    ViewData["Title"] = "News Details";
+}
+
+<h1>News Details</h1>
+<hr />
+
+@if (Model.NewsArticle != null)
+{
+    <div>
+        <h4>@Model.NewsArticle.NewsTitle</h4>
+        <hr />
+        <dl class="row">
+            <dt class="col-sm-2">Headline</dt>
+            <dd class="col-sm-10">@Model.NewsArticle.Headline</dd>
+
+            <dt class="col-sm-2">Category</dt>
+            <dd class="col-sm-10">@Model.NewsArticle.Category?.CategoryName</dd>
+
+            <dt class="col-sm-2">Content</dt>
+            <dd class="col-sm-10" style="white-space: pre-wrap;">@Model.NewsArticle.NewsContent</dd>
+
+            <dt class="col-sm-2">Author</dt>
+            <dd class="col-sm-10">@Model.NewsArticle.CreatedBy?.AccountName</dd>
+
+            <dt class="col-sm-2">Created Date</dt>
+            <dd class="col-sm-10">@Model.NewsArticle.CreatedDate?.ToString("dd/MM/yyyy")</dd>
+
+            <dt class="col-sm-2">Status</dt>
+            <dd class="col-sm-10">@(Model.NewsArticle.NewsStatus == true ? "Active" : "Inactive")</dd>
+        </dl>
+    </div>
+}
+<div>
+    <a asp-page="/Index" class="btn btn-secondary">Back to List</a>
+</div>

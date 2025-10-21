@@ -1,0 +1,49 @@
+﻿@model NguyenThiMyNuRazorPages.Pages.News.IndexModel
+
+<table class="table table-hover">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Author</th>
+            <th>Created Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.NewsArticles)
+        {
+            <tr>
+                <td>@item.NewsTitle</td>
+                <td>@item.Category.CategoryName</td>
+                <td>@item.CreatedBy.AccountName</td>
+                <td>@item.CreatedDate?.ToString("dd/MM/yyyy")</td>
+                <td>
+                    @if (item.NewsStatus == true)
+                    {
+                        <span class="badge bg-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">Inactive</span>
+                    }
+                </td>
+                <td>
+                    @* Nút Details hiển thị cho tất cả người dùng đã đăng nhập *@
+                    <a asp-page="./Details" asp-route-id="@item.NewsArticleID" class="btn btn-sm btn-outline-info">Details</a>
+
+                    @* Chỉ hiển thị nút Edit và Delete cho Admin (vai trò 0) và Staff (vai trò 1) *@
+                    @if (Model.CurrentUser?.AccountRole == 0 || Model.CurrentUser?.AccountRole == 1)
+                    {
+                        <button type="button" class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#newsArticleModal" data-url="@Url.Page("./Edit", new { id = item.NewsArticleID })">
+                            Edit
+                        </button>
+
+                        <a asp-page="./Delete" asp-route-id="@item.NewsArticleID" class="btn btn-sm btn-outline-danger">Delete</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

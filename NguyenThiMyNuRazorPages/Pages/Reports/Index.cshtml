@@ -1,0 +1,56 @@
+﻿@page
+@model NguyenThiMyNuRazorPages.Pages.Reports.IndexModel
+@{
+    ViewData["Title"] = "News Report";
+}
+
+<h1>News Statistics Report</h1>
+<hr />
+
+<form method="post">
+    <div class="row align-items-end">
+        <div class="col-md-4">
+            <label asp-for="StartDate" class="form-label"></label>
+            <input asp-for="StartDate" type="date" class="form-control" />
+        </div>
+        <div class="col-md-4">
+            <label asp-for="EndDate" class="form-label"></label>
+            <input asp-for="EndDate" type="date" class="form-control" />
+        </div>
+        <div class="col-md-4">
+            <button type="submit" class="btn btn-primary">Filter Report</button>
+        </div>
+    </div>
+</form>
+<hr />
+
+<h3>Report from @Model.StartDate.ToShortDateString() to @Model.EndDate.ToShortDateString()</h3>
+
+@if (Model.ReportResult != null && Model.ReportResult.Any())
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Created Date</th>
+                <th>Category</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.ReportResult)
+            {
+                <tr>
+                    <td>@item.NewsTitle</td>
+                    <td>@item.CreatedBy.AccountName</td>
+                    <td>@item.CreatedDate</td>
+                    <td>@item.Category.CategoryName</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p class="mt-3">No news articles found in the selected period.</p>
+}

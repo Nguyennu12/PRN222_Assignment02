@@ -1,0 +1,85 @@
+﻿@page
+@model NguyenThiMyNuRazorPages.Pages.News.IndexModel
+@{
+    ViewData["Title"] = "News Articles";
+}
+
+<h1>News Articles</h1>
+<form method="get" class="mb-3">
+    <div class="input-group">
+        <input type="text" asp-for="SearchTerm" class="form-control" placeholder="Search by title or headline..." />
+        <button type="submit" class="btn btn-primary">Search</button>
+        <a asp-page="./Index" class="btn btn-secondary">Clear</a>
+    </div>
+</form>
+<hr />
+
+@if (Model.CurrentUser.AccountRole == 1)
+{
+    <p>
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#newsArticleModal" data-url="@Url.Page("Create")">
+            Create New
+        </button>
+    </p>
+}
+
+<div id="news-table-container">
+    @* The data table will be loaded here for easier updates *@
+    @await Html.PartialAsync("_NewsArticleTablePartial", Model)
+</div>
+
+@* Include the Modal Partial View *@
+@await Html.PartialAsync("_NewsArticleModalPartial", new BusinessObjects.NewsArticle())
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            var placeholder = $('#newsArticleModal .modal-body');
+
+            // Open modal for Create or Edit
+            $('#newsArticleModal').on('show.bs.modal', function (event) {
+                var button = $(event.relatedTarget);
+                var url = button.data('url');
+                var title = url.indexOf('Create') > -1 ? 'Create News Article' : 'Edit News Article';
+                $(this).find('.modal-title').text(title);
+
+                // Use AJAX to load the form content
+                $.get(url).done(function (data) {
+                    placeholder.html(data);
+                });
+            });
+
+            // Handle form submission inside modal
+            placeholder.on('click', '[type="submit"]', function (event) {
+                event.preventDefault();
+                var form = $(this).parents('form');
+                var url = form.attr('action');
+                var data = form.serialize();
+
+                $.post(url, data).done(function (res) {
+                    if (res.success) {
+                        $('#newsArticleModal').modal('hide');
+                        // No need to reload the page because SignalR will handle updates
+                    } else {
+                        // If there are validation errors, server will return form with errors
+                        placeholder.html(res);
+                    }
+                });
+            });
+
+            // SignalR event handling
+            var connection = new signalR.HubConnectionBuilder().withUrl("/newsHub").build();
+
+            connection.on("ReceiveNewsUpdate", function () {
+                console.log("News updated. Refreshing table...");
+                // Reload only the table, not the whole page
+                $("#news-table-container").load("/News?handler=NewsTablePartial");
+            });
+
+            connection.start().catch(function (err) {
+                return console.error(err.toString());
+            });
+        });
+    </script>
+}

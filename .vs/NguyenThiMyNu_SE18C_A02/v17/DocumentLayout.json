@@ -1,0 +1,311 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A44C975-E777-4DF4-91A3-DC60D5B51056}|BusinessObjects\\BusinessObjects.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\businessobjects\\newsarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A44C975-E777-4DF4-91A3-DC60D5B51056}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\newsarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\nguyenthimynurazorpages.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\nguyenthimynurazorpages.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\accounts\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\accounts\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\accounts\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\accounts\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\accounts\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\accounts\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\news\\_createoreditpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\news\\_createoreditpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\news\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\news\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6366F7D8-F60F-4C27-BCB6-1408FBDC0458}|DataAccess\\DataAccess.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\dataaccess\\repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6366F7D8-F60F-4C27-BCB6-1408FBDC0458}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6366F7D8-F60F-4C27-BCB6-1408FBDC0458}|DataAccess\\DataAccess.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\dataaccess\\interfaces\\itagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6366F7D8-F60F-4C27-BCB6-1408FBDC0458}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\interfaces\\itagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\news\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\news\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|d:\\prn222\\nguyenthimynu_se18c_a02\\nguyenthimynurazorpages\\pages\\profile\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70FB7D7B-5C21-494D-9B08-5D99F294C98F}|NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj|solutionrelative:nguyenthimynurazorpages\\pages\\profile\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NguyenThiMyNuRazorPages",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\NguyenThiMyNuRazorPages.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T14:36:51.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewsArticle.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\BusinessObjects\\NewsArticle.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\NewsArticle.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\BusinessObjects\\NewsArticle.cs",
+              "RelativeToolTip": "BusinessObjects\\NewsArticle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:36:16.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Accounts\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\Accounts\\Delete.cshtml.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Accounts\\Delete.cshtml.cs",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\Accounts\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:33:26.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Accounts\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\Accounts\\Details.cshtml.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Accounts\\Details.cshtml.cs",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\Accounts\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:31:48.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Accounts\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\Accounts\\Create.cshtml.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Accounts\\Create.cshtml.cs",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\Accounts\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:31:32.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_CreateOrEditPartial.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\_CreateOrEditPartial.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\News\\_CreateOrEditPartial.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\_CreateOrEditPartial.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\News\\_CreateOrEditPartial.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwDsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T19:42:47.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TagRepository.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\DataAccess\\Repositories\\TagRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repositories\\TagRepository.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\DataAccess\\Repositories\\TagRepository.cs",
+              "RelativeToolTip": "DataAccess\\Repositories\\TagRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:39:14.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ITagRepository.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\DataAccess\\Interfaces\\ITagRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Interfaces\\ITagRepository.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\DataAccess\\Interfaces\\ITagRepository.cs",
+              "RelativeToolTip": "DataAccess\\Interfaces\\ITagRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:38:54.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:34:42.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Index.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T19:34:09.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\News\\Details.cshtml.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\Details.cshtml.cs",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\News\\Details.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:20:42.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\Details.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\News\\Details.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\Details.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\News\\Details.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwCUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T19:20:29.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Profile\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\Profile\\Index.cshtml.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Profile\\Index.cshtml.cs",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\Profile\\Index.cshtml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:18:22.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Program.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Program.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Program.cs",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwB4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:42:23.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\Index.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\News\\Index.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\Index.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\News\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T18:25:42.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\appsettings.json",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\appsettings.json",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\appsettings.json",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T18:24:58.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\News\\Edit.cshtml.cs",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\News\\Edit.cshtml.cs",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\News\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T18:16:01.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "NguyenThiMyNuRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\prn222\\NguyenThiMyNu_SE18C_A02\\NguyenThiMyNuRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "NguyenThiMyNuRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T16:50:30.121Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

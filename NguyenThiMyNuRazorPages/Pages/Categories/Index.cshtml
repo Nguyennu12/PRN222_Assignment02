@@ -1,0 +1,33 @@
+﻿@page
+@model NguyenThiMyNuRazorPages.Pages.Categories.IndexModel
+@{
+    ViewData["Title"] = "Category Management";
+}
+
+<h1>Category Management</h1>
+<p><a class="btn btn-primary" asp-page="Create">Create New Category</a></p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Status</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Categories)
+        {
+            <tr>
+                <td>@item.CategoryName</td>
+                <td>@item.CategoryDesciption</td>
+                <td>@(item.IsActive == true ? "Active" : "Inactive")</td>
+                <td>
+                    <a asp-page="./Edit" asp-route-id="@item.CategoryID">Edit</a> |
+                    <a asp-page="./Delete" asp-route-id="@item.CategoryID">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

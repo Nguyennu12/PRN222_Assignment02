@@ -1,0 +1,39 @@
+﻿@page
+@model NguyenThiMyNuRazorPages.Pages.Profile.IndexModel
+@{
+    ViewData["Title"] = "My Profile";
+}
+
+<h1>My Profile</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        @if (!string.IsNullOrEmpty(Model.Message))
+        {
+            <div class="alert alert-success">@Model.Message</div>
+        }
+        <form method="post">
+            <input type="hidden" asp-for="CurrentUser.AccountID" />
+            <input type="hidden" asp-for="CurrentUser.AccountRole" />
+
+            <div class="form-group mb-3">
+                <label asp-for="CurrentUser.AccountEmail" class="control-label"></label>
+                <input asp-for="CurrentUser.AccountEmail" class="form-control" readonly />
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="CurrentUser.AccountName" class="control-label"></label>
+                <input asp-for="CurrentUser.AccountName" class="form-control" />
+                <span asp-validation-for="CurrentUser.AccountName" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="CurrentUser.AccountPassword" class="control-label"></label>
+                <input asp-for="CurrentUser.AccountPassword" type="password" class="form-control" />
+                <span asp-validation-for="CurrentUser.AccountPassword" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save Changes" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>

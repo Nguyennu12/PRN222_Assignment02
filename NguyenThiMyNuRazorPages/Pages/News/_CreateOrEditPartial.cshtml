@@ -1,0 +1,88 @@
+﻿@using Microsoft.AspNetCore.Mvc.RazorPages
+@using NguyenThiMyNuRazorPages.Pages.News
+@using BusinessObjects
+
+@model PageModel
+
+@{
+    var isCreate = Model is CreateModel;
+    var newsArticle = isCreate ? ((CreateModel)Model).NewsArticle : ((EditModel)Model).NewsArticle;
+    var categories = isCreate ? ((CreateModel)Model).Categories : ((EditModel)Model).Categories;
+    var allTags = isCreate ? ((CreateModel)Model).AllTags : ((EditModel)Model).AllTags;
+    var selectedTagIds = isCreate ? ((CreateModel)Model).SelectedTagIds : ((EditModel)Model).SelectedTagIds;
+}
+
+<form method="post" asp-page="@(isCreate ? "./Create" : "./Edit")">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    @if (!isCreate)
+    {
+        <input type="hidden" asp-for="@newsArticle.NewsArticleID" />
+        <input type="hidden" asp-for="@newsArticle.CreatedDate" />
+        <input type="hidden" asp-for="@newsArticle.CreatedByID" />
+    }
+
+    @if (isCreate)
+    {
+        <div class="form-group mb-3">
+            <label asp-for="@newsArticle.NewsArticleID" class="control-label">Article ID</label>
+            <input asp-for="@newsArticle.NewsArticleID" class="form-control" />
+            <span asp-validation-for="@newsArticle.NewsArticleID" class="text-danger"></span>
+        </div>
+    }
+
+    <div class="form-group mb-3">
+        <label asp-for="@newsArticle.NewsTitle" class="control-label">Title</label>
+        <input asp-for="@newsArticle.NewsTitle" class="form-control" />
+        <span asp-validation-for="@newsArticle.NewsTitle" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="@newsArticle.Headline" class="control-label">Headline</label>
+        <input asp-for="@newsArticle.Headline" class="form-control" />
+        <span asp-validation-for="@newsArticle.Headline" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="@newsArticle.NewsContent" class="control-label">Content</label>
+        <textarea asp-for="@newsArticle.NewsContent" class="form-control" rows="5"></textarea>
+        <span asp-validation-for="@newsArticle.NewsContent" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="@newsArticle.CategoryID" class="control-label">Category</label>
+        <select asp-for="@newsArticle.CategoryID" class="form-control" asp-items="categories">
+            <option value="">-- Select Category --</option>
+        </select>
+        <span asp-validation-for="@newsArticle.CategoryID" class="text-danger"></span>
+    </div>
+
+    
+    <div class="form-group mb-3">
+        <label class="control-label">Tags</label>
+        <div class="border p-2 rounded" style="max-height: 150px; overflow-y: auto;">
+            @if (allTags != null)
+            {
+                @foreach (var tag in allTags)
+                {
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="SelectedTagIds" value="@tag.TagID"
+                               id="tag-@tag.TagID" @(selectedTagIds != null && selectedTagIds.Contains(tag.TagID) ? "checked" : "") />
+                        <label class="form-check-label" for="tag-@tag.TagID">@tag.TagName</label>
+                    </div>
+                }
+            }
+        </div>
+    </div>
+
+    <div class="form-group form-check mb-3">
+        <label class="form-check-label">
+            <input class="form-check-input" asp-for="@newsArticle.NewsStatus" /> Is Active
+        </label>
+    </div>
+
+    <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="submit" class="btn btn-primary">Save changes</button>
+    </div>
+</form>

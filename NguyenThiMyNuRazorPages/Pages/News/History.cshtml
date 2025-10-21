@@ -1,0 +1,33 @@
+﻿@page
+@model NguyenThiMyNuRazorPages.Pages.News.HistoryModel
+@{
+    ViewData["Title"] = "My News History";
+}
+
+<h1>My News History</h1>
+<hr />
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Created Date</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.NewsHistory)
+        {
+            <tr>
+                <td>@item.NewsTitle</td>
+                <td>@item.Category.CategoryName</td>
+                <td>@item.CreatedDate</td>
+                <td>@(item.NewsStatus == true ? "Active" : "Inactive")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+<div>
+    <a asp-page="./Index">Back to News List</a>
+</div>

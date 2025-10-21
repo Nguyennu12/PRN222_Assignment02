@@ -1,0 +1,55 @@
+﻿@page "{id:int}"
+@model NguyenThiMyNuRazorPages.Pages.Accounts.EditModel
+@{
+    ViewData["Title"] = "Create Account";
+}
+
+<h1>Edit Account</h1>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Account.AccountID" class="control-label"></label>
+                <input asp-for="Account.AccountID" class="form-control" />
+                <span asp-validation-for="Account.AccountID" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Account.AccountName" class="control-label"></label>
+                <input asp-for="Account.AccountName" class="form-control" />
+                <span asp-validation-for="Account.AccountName" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Account.AccountEmail" class="control-label"></label>
+                <input asp-for="Account.AccountEmail" type="email" class="form-control" />
+                <span asp-validation-for="Account.AccountEmail" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Account.AccountPassword" class="control-label"></label>
+                <input asp-for="Account.AccountPassword" type="password" class="form-control" />
+                <span asp-validation-for="Account.AccountPassword" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Account.AccountRole" class="control-label"></label>
+                <select asp-for="Account.AccountRole" class="form-control">
+                    <option value="">-- Select Role --</option>
+                    <option value="1">Staff</option>
+                    <option value="2">Lecturer</option>
+                </select>
+                <span asp-validation-for="Account.AccountRole" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+                <a asp-page="Index" class="btn btn-secondary">Back to List</a>
+                <input type="hidden" asp-for="Account.AccountID" />.
+            </div>
+        </form>
+    </div>
+</div>

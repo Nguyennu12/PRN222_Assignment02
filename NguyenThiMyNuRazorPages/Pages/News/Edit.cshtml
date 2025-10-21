@@ -1,0 +1,50 @@
+﻿@page "{id}"
+@model NguyenThiMyNuRazorPages.Pages.News.EditModel
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit News Article</h1>
+<hr />
+<div class="row">
+    <div class="col-md-8">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            @* Thêm các trường ẩn để không làm mất dữ liệu cũ *@
+            <input type="hidden" asp-for="NewsArticle.NewsArticleID" />
+            <input type="hidden" asp-for="NewsArticle.CreatedDate" />
+            <input type="hidden" asp-for="NewsArticle.CreatedByID" />
+
+            <div class="form-group mb-3">
+                <label asp-for="NewsArticle.NewsTitle" class="control-label"></label>
+                <input asp-for="NewsArticle.NewsTitle" class="form-control" />
+                <span asp-validation-for="NewsArticle.NewsTitle" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="NewsArticle.NewsContent" class="control-label"></label>
+                <textarea asp-for="NewsArticle.NewsContent" class="form-control" rows="5"></textarea>
+                <span asp-validation-for="NewsArticle.NewsContent" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="NewsArticle.CategoryID" class="control-label"></label>
+                <select asp-for="NewsArticle.CategoryID" class="form-control" asp-items="Model.Categories">
+                </select>
+                <span asp-validation-for="NewsArticle.CategoryID" class="text-danger"></span>
+            </div>
+
+            <div class="form-group form-check mb-3">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="NewsArticle.NewsStatus" /> @Html.DisplayNameFor(model => model.NewsArticle.NewsStatus)
+                </label>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+                <a asp-page="Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>

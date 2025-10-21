@@ -1,0 +1,11 @@
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\prn222\NguyenThiMyNu_SE18C_A02\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll

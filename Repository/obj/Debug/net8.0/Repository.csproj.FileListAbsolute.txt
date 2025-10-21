@@ -1,0 +1,17 @@
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\bin\Debug\net8.0\Repository.deps.json
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\bin\Debug\net8.0\Repository.dll
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\bin\Debug\net8.0\Repository.pdb
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\bin\Debug\net8.0\BusinessObjects.dll
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\bin\Debug\net8.0\DataAccess.dll
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\bin\Debug\net8.0\BusinessObjects.pdb
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\bin\Debug\net8.0\DataAccess.pdb
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\Repository.csproj.AssemblyReference.cache
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\Repository.AssemblyInfoInputs.cache
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\Repository.AssemblyInfo.cs
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\Repository.csproj.CoreCompileInputs.cache
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\Repository.csproj.Up2Date
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\Repository.dll
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\refint\Repository.dll
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\Repository.pdb
+D:\prn222\NguyenThiMyNu_SE18C_A02\Repository\obj\Debug\net8.0\ref\Repository.dll

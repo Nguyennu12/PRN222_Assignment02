@@ -1,0 +1,48 @@
+﻿@page
+@model NguyenThiMyNuRazorPages.Pages.Accounts.IndexModel
+@{
+    ViewData["Title"] = "Account Management";
+}
+
+<h1>Account Management</h1>
+
+<p>
+    <a class="btn btn-primary" asp-page="Create">Create New Account</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Accounts)
+        {
+            <tr>
+                <td>@item.AccountID</td>
+                <td>@item.AccountName</td>
+                <td>@item.AccountEmail</td>
+                <td>
+                    @if (item.AccountRole == 1)
+                    {
+                        <span>Staff</span>
+                    }
+                    else if (item.AccountRole == 2)
+                    {
+                        <span>Lecturer</span>
+                    }
+                </td>
+                <td>
+                    <a asp-page="./Edit" asp-route-id="@item.AccountID">Edit</a> |
+                    <a asp-page="./Details" asp-route-id="@item.AccountID">Details</a> |
+                    <a asp-page="./Delete" asp-route-id="@item.AccountID">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
